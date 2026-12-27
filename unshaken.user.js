@@ -1,5 +1,5 @@
 // ==UserScript==
-// @name         YouTube Buffered Stabilizer
+// @name         Unshaken - YouTube Video Stabilizer
 // @namespace    https://github.com/altunyurt/unshaken
 // @version      6.7
 // @description  Analyses buffered video ahead of playback and fixes the jitter on the fly. Ctrl+Alt+Shift+S toggle, +D debug, +L log.
